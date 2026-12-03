@@ -1,0 +1,480 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Erich Reiss - Briefwechsel mit Gottfried Benn 1946–1951</title>
+                <editor>Lena Kieninger<email>lena.kieninger@stud-mail.uni-wuerzburg.de</email>
+                </editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
+                </publisher>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
+                </availability>
+                <date when="2026-11-31T11:15:35.237-01:00"/>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="print" xml:id="y6a46766-4b6a-4358-888b-d46dddfa383f">Erich Reiss: Ein jüdischer Verleger in Berlin und sein Briefwechsel mit Gottfried Benn 1946 bis 1951, hg. v. Peter W. H. Kröger, Berlin 2024.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="1">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1946-04-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="2">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1946-05-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="3">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1946-11-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="4">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1947-03-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="5">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1947-04-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="6">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1947-11-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="7">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1947-12-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="8">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1948-12-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="9">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1949-01-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1949-01-12"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="10">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-01-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <date notAfter="1949-01-22"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="11">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1949-01-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1949-01-25"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="12">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-01-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date evidence="conjecture" when="1949-02-28"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="13">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-01-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date evidence="conjecture" when="1949-02-28"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="14">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1949-02-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notAfter="1949-03-05"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="15">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-03-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="16">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1949-04-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="17">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1949-06-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="18">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1949-09-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="19">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-09-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="20">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-11-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <date notAfter="1949-11-22"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="21">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date evidence="conjecture" when="1949-12-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notAfter="1949-12-20"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="22">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-12-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <date notAfter="1949-12-31"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="23">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1949-12-31"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notAfter="1950-01-19"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="24">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-01-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="25">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-04-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date evidence="conjecture" when="1950-05-13"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="26">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1950-05-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notAfter="1950-05-17"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="27">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-05-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="28">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5087463">Hillsboro</placeName>
+                    <date when="1950-07-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="29">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-09-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="30">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-01-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <date notAfter="1951-01-23"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="31">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1951-01-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="32">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1951-03-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="33">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-04-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <date notAfter="1951-05-08"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="34">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <persName ref="https://d-nb.info/gnd/117452556">Nele Benn</persName>
+                    <placeName ref="http://www.geonames.org/2809346">Wiesbaden</placeName>
+                    <date when="1951-05-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119239175">Erich Reiss</persName>
+                    <date notBefore="1951-05-26" notAfter="1951-06-08"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="35">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1951-05-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notAfter="1951-05-15"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="36">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-05-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="37">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1951-05-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="38">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date when="1951-06-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="39">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-01-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="40">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date notBefore="1953-11-30">Anf. Dez. 53</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notAfter="1953-12-20"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="41">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1953-12-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#y6a46766-4b6a-4358-888b-d46dddfa383f" key="42">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
+                    <date evidence="conjecture" when="1954"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>

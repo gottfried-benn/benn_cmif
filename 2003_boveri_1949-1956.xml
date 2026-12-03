@@ -1,0 +1,404 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Gottfried Benn/Margret Boveri: Briefwechsel 1949–1956</title>
+                <editor>Lena Kieninger<email>lena.kieninger@stud-mail.uni-wuerzburg.de</email>
+                </editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
+                </publisher>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
+                </availability>
+                <date when="2026-12-02T22:07:60.568-01:00"/>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="print" xml:id="h3aa9853-d931-41c4-8683-7c1d34f2d48f">Gottfried Benn, Margret Boveri: Briefwechsel 1949–1956, in: Berliner Hefte 5 (2003), S. 63–126.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="1">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <date notBefore="1949-04-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="2">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-04-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <date notAfter="1949-04-23"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="3">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-04-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="4">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-05-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="5">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-06-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="6">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-07-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="7">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-08-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="8">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-01-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="9">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-07-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="10">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-07-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="11">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-08-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notAfter="1950-08-08"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="12">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-08-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="13">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-08-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="14">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-01-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="15">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-01-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="16">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/3183587">Abano</placeName>
+                    <date when="1951-02-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="17">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-03-31"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="18">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-04-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="19">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-05-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="20">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-05-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="21">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-05-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="22">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-09-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="23">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-11-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="24">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-11-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="25">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date notBefore="1951-12" notAfter="1952-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="26">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2952984">Bamberg</placeName>
+                    <date when="1952-03-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="27">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-12-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="28">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-12-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="29">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-06-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="30">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-06-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="31">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-07-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="32">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2806108">Worpswede</placeName>
+                    <date when="1954-08-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="33">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1955-05-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="34">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1955-05-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="35">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1955-05-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="36">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1956-05-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#h3aa9853-d931-41c4-8683-7c1d34f2d48f" key="37">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date notBefore="1956-07-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>

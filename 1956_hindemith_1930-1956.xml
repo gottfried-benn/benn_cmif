@@ -1,0 +1,620 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Gottfried Benn - Briefwechsel mit Paul Hindemith</title>
+                <editor>Lena Kieninger<email>lena.kieninger@stud-mail.uni-wuerzburg.de</email>
+                </editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
+                </publisher>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
+                </availability>
+                <date when="2026-12-02T22:35:02.917-01:00"/>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="print" xml:id="ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf">Gottfried Benn: Briefwechsel mit Paul Hindemith, hg. v. Ann Clark Fehn, 2. Auflage, Stuttgart 1993.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="1">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-05-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="2">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-06-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="3">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-07-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="4">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-07-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2925533">Frankfurt</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="5">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-08-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="6">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-08-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="7">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-10-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="8">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-10-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="9">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-11-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="10">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date cert="low" when="1930-12-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="11">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-03-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="12">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-03-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="13">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-03-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="14">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-03-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="15">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-04-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="16">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-04-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="17">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-04-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="18">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-04-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="19">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-05-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="20">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-05-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="21">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-05-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="22">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-05-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="23">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1931-05-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="24">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-05-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="25">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-06-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="26">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-06-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="27">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-06-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="28">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-06-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="29">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date cert="low" when="1931-06-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="30">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-06-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="31">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-07-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="32">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-08-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2878824">Lenggries</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="33">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-08-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="34">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-08-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="35">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-08-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2878824">Lenggries</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="36 (in der Buchausgabe versehentlich erst nach Nr. 37 eingeordnet)">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2835105">Schwarzburg</placeName>
+                    <date when="1931-08-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="37">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2835105">Schwarzburg</placeName>
+                    <date when="1931-09-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="38">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-09-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="39">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-09-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="40">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-12-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="41">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-03-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="42">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-03-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="43">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-04-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="44">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-05-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="45">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-06-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="46">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-07-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="47">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-08-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="48">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-08-31"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="49">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-09-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2925533">Frankfurt</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="50">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1933-10-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="51">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1934-01-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="52">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-01-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="53">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-01-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="54">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-03-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119279673">Gertrud Hindemith</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="55">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2657887">Zweisimmen</placeName>
+                    <date cert="low" when="1932-08-20">um den 20.8.1932</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="56">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2657887">Zweisimmen</placeName>
+                    <date notAfter="1932-08-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="57">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118551256">Paul Hindemith</persName>
+                    <placeName ref="http://www.geonames.org/7288522">Veyras</placeName>
+                    <date notBefore="1932-09-01">wahrscheinlich Anfang September 1932</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf" key="58 (unter den Briefen Benns an andere Empfänger, S. 90)">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notBefore="1954" notAfter="1956"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="http://d-nb.info/gnd/105428175">Ernst Nef</persName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>
