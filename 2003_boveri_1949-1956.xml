@@ -269,7 +269,7 @@
                 <correspAction type="sent">
                     <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
                     <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
-                    <date notBefore="1951-12" notAfter="1952-01"/>
+                    <date notBefore="1951-12-01" notAfter="1952-01-31"/>
                 </correspAction>
                 <correspAction type="received">
                     <persName ref="https://d-nb.info/gnd/118514067">Margret Boveri</persName>
