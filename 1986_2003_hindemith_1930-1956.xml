@@ -10,11 +10,11 @@
                 <publisher>
                     <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
                 </publisher>
+                <date when="2026-12-02T22:35:02.917-01:00"/>
                 <idno type="url">https://raw.githubusercontent.com/gottfried-benn/benn_cmif/refs/heads/main/1986_2003_hindemith_1930-1956.xml</idno>
                 <availability>
                     <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
                 </availability>
-                <date when="2026-12-02T22:35:02.917-01:00"/>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="print" xml:id="ne6989f1-db9b-4e3b-8680-7a5a7ecbabdf">Gottfried Benn: Briefwechsel mit Paul Hindemith, hg. v. Ann Clark Fehn, 2. Auflage, Stuttgart 1993.</bibl>
