@@ -444,7 +444,7 @@
                 <correspAction type="sent">
                     <persName ref="https://d-nb.info/gnd/119286408">Lotte Jacobi</persName>
                     <placeName evidence="conjecture" ref="http://www.geonames.org/5128581">New York</placeName>
-                    <date notBefore="1953-11-30">Anf. Dez. 53</date>
+                    <date <date notBefore="1953-12-01" notAfter="1953-12-10">Anf. Dez. 53</date>
                 </correspAction>
                 <correspAction type="received">
                     <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
