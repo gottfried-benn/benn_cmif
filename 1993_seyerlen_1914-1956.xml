@@ -1,0 +1,945 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Gottfried Benn/Egmont Seyerlen - Briefwechsel 1914-1956</title>
+                <editor>Lena Kieninger<email>lena.kieninger@stud-mail.uni-wuerzburg.de</email>
+                </editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
+                </publisher>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
+                </availability>
+                <date when="2026-11-10T10:13:46.682-01:00"/>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="print" xml:id="o61c8999-4ddb-46e1-8557-d542fabb85a6">Gottfried Benn, Egmont Seyerlen: Briefwechsel 1914-1956, hg. v. Gerhard Schuster, Stuttgart 1993.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="1">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1914-03-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="2">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1922-05-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="3">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2843325">Rügen</placeName>
+                    <date when="1922-08-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="4">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1922-09-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="5">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1923-04-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="6">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2934020">Eberbach</placeName>
+                    <date when="1923-07-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="7">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1923-07-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="8">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1923-07-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="9">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1923-12-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Illo Winter</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="10">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1924-04-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="11">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2912236">Hahnenklee</placeName>
+                    <date when="1924-06-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Illo Winter</persName>
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="12">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1925-01-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="13">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="14">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date cert="low" when="1925-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="15">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date evidence="conjecture" when="1931-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="16">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-05-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="17">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1933-02-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="18">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1933-04-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="19">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1933"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="20">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" notAfter="1934-03-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="21">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1935-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="22">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date cert="low" when="1936-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="23">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-07-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="24">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-12-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="25">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1937-03-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="26">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1937-07-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="27">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1937-09-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="28">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1937-11-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="29">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1937-12-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="30">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1938-01-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="31">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1938-01-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="32">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1938-06-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="33">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1938-07-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="34">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1938-12-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="35">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1939-03-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="36">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/1268489220">Herta Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1939-03-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="37">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1939-04-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="38">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1939-05-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="39">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1939-10-31"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="40">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1939-12-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2867714">München</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="41">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1940-04-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="42">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/1268489220">Herta Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1940-06-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="43">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <persName ref="https://d-nb.info/gnd/1268489220">Herta Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1940-10-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="44">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1940-10-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="45">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1940-12-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="46">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1941-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="47">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1941-04-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="48">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1941-06-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="49">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2924656">Friedrichroda</placeName>
+                    <date when="1941-07-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="50">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date to="1942-06-01" from="1942-05-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="51">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/1268489220">Herta Benn</persName>
+                    <date when="1942-09-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Auguste Seyerlen</persName>
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="52">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1942-09-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Auguste Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="53">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1942-10-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="54">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1943-08-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="55">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                    <date when="1943-09-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="56">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                    <date when="1943-10-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="57">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                    <date when="1944-04-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="58">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                    <date when="1944-07-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="59">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/1268489220">Herta Benn</persName>
+                    <placeName ref="http://www.geonames.org/2953386">Bad Oeynhausen</placeName>
+                    <date when="1944-07-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Auguste Seyerlen</persName>
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="60">
+                <correspAction type="sent">
+                    <persName ref="http://correspSearch.net/unknown">Unbekannt</persName>
+                    <placeName ref="http://www.geonames.org/2811918">Weißenbrunn</placeName>
+                    <date evidence="conjecture" when="1945-10-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="61">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1945-12-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="62">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1946-01-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="63">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date to="1946-04-22" evidence="conjecture" from="1946-04-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="64">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1947-01-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="65">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1947-09-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="66">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1947-12-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="67">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1948-03-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="68">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1948-04-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="69">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1948-05-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="70">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-01-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="71">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-07-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="72">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1949-12-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="73">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1950-04-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="74">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1950-04-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="75">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1950-10-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="76">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1950-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="77">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-12-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="78">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date to="1952-04-14" evidence="conjecture" from="1952-04-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="79">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date notAfter="1953-12-31"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="80">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-03-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="81">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1954-03-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="82">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1954-03-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="83">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-03-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="84">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1954-03-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="85">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1954-04-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="86">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-06-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="87">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1954-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="88">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1955-12-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="89">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1956-03-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="90">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1956-04-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="91">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date evidence="conjecture" when="1956-04-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#o61c8999-4ddb-46e1-8557-d542fabb85a6" key="92">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/119099012">Egmont Seyerlen</persName>
+                    <placeName ref="http://www.geonames.org/2822075">Tittmoning</placeName>
+                    <date when="1956-07-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>

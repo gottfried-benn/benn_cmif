@@ -1,0 +1,1556 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Gottfried Benn/Thea Sternheim - Briefwechsel</title>
+                <editor>Lena Kieninger<email>lena.kieninger@stud-mail.uni-wuerzburg.de</email>
+                </editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
+                </publisher>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
+                </availability>
+                <date when="2026-11-10T11:10:47.421-01:00"/>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="print" xml:id="s6087993-24c1-4af1-bb68-79851ef7454e">Gottfried Benn, Thea Sternheim: Briefwechsel und Aufzeichnungen. Mit Briefen und Tagebuchauszügen Mopsa Sternheims, hg. v. Thomas Ehrsam, Göttingen 2004.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="18">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1925-11-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2658212">Uttwil</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="28">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2658212">Uttwil</placeName>
+                    <date evidence="conjecture" when="1926-03-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="30">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date evidence="conjecture" when="1926-04-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="43">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2658212">Uttwil</placeName>
+                    <date evidence="conjecture" when="1926-06-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="47">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2658212">Uttwil</placeName>
+                    <date evidence="conjecture" when="1926-07-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="48">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2658212">Uttwil</placeName>
+                    <date evidence="conjecture" when="1926-08-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="50">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2658212">Uttwil</placeName>
+                    <date when="1926-08-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="59">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1928-04-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="61">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1928-05-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="62">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date evidence="conjecture" when="1928-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="65">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1928-07-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="72">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1929-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="79">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2999683">Les Sables-D‘Olonne</placeName>
+                    <date when="1929-08-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="80">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/3013534">Hendaye</placeName>
+                    <date when="1929-09-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="85">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1929-11-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="87">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date cert="low" when="1930">ca. 1930</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="98">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-03-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="104">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-06-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="107">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-07-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="108">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-08-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="112">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-09-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="117">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-12-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="119">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-12-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="125">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1931-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="144">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-07-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="147">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-08-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="149">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-08-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="151">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2835105">Schwarzburg</placeName>
+                    <date when="1931-09-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="164">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-12-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="167">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-04-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="177">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-11-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="254">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1949-06-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1949-07-30"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="255">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-07-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1949-08-02"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="256">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-08-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1949-08-05"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="259">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1949-08-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date evidence="conjecture" when="1949-08-11"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="264">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-08-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="266">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1949-08-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="269">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1949-08-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159" cert="low">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="270">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1949-08-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="273">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1949-10-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1949-10-28"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="274">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-10-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="279">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="281">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1949-12-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="284">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-12-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="285">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1949-12-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="286">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1949-12-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="290">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-03-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1950-03-09"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="293">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1950-03-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="296">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/3028808">Cannes</placeName>
+                    <date evidence="conjecture" when="1950-05-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="299">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1950-06-26"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="304">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1950-07-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="308">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <persName>Ingeborg Esterer-Günther</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1950-09-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date notAfter="1950-09-28"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="310">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-09-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="312">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <persName>Ingeborg Esterer-Günther</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1950-10-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="313">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1950-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date notAfter="1950-10-19"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="314">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1950-10-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="316">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1950-10-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="318">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1950-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1950-11-25"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="320">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1950-12-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="321">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-12-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1950-12-29"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="325">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1951-01-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="327">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-02-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1951-02-12"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="328">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-02-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1951-02-13"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="332">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1951-02-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="335">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1951-03-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="336">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-04-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="337">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1951-04-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="338">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-04-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="339">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <date evidence="conjecture" when="1951-05-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="341">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-05-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="344">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1951-08-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="346">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date notAfter="1951-09-19"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="348">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1951-09-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="349">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1951-12-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="351">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-12-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date notAfter="1951-12-27"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="353">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1951-12-31"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="358">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <persName ref="https://d-nb.info/gnd/118734806">Max Niedermayer</persName>
+                    <persName ref="https://d-nb.info/gnd/117000175">Lilo Niedermayer</persName>
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <persName ref="https://d-nb.info/gnd/117517976">Marguerite Valerie Schlüter</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1952-04-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="359">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-04-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="363">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-06-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1952-06-09"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="364">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-06-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="367">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-06-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1952-06-13"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="368">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-06-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="369">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1952-06-18"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="375">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-07-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1952-07-12"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="376">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-07-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="377">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-07-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="382">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-08-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="383">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-09-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="385">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-09-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="386">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-09-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="394">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-10-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="397">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-10-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="398">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-10-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1952-10-19"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="399">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-10-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="400">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-10-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="401">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-10-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="403">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1952-11-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1952-11-25"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="405">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-12-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date notAfter="1952-12-22"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="406">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1952-12-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="407">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1953-01-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="413">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1953-03-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1953-03-07"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="414">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1953-03-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date notAfter="1953-03-10"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="416">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2983843">Reux</placeName>
+                    <date when="1953-03-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="418">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1953-03-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="423">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1953-04-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="425">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/3170051">Positano</placeName>
+                    <date when="1953-06-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="426">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1953-06-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="427">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1953-07-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="433">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1953-10-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="434">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1953-10-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1953-10-10"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="436">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/12122743X">Mopsa Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1953-10-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="439">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1953-10-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="441">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1953-11-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="443">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1953-11-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="444">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1953-11-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="446">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1953-12-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date notBefore="1953-12-20"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="447">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <date when="1953-12-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="453">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1954-03-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date notAfter="1954-03-15"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="454">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1954-03-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="455">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1954-04-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="458">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date notAfter="1954-06-07"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="462">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1954-07-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="463">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1954-09-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date notAfter="1954-09-09"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="464">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-09-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="465">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1954-09-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="466">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1954-09-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="467">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-09-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="469">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1954-09-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1954-09-23"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="470">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1954-09-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="473">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1954-12-31"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="474">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1955-01-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date evidence="conjecture" when="1955-01-07"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="477">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1955-04-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="478">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1955-05-03">02.05.1955 und 03.05.1955</date>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="486">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1956-04-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1956-05-02"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="492">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date evidence="conjecture" when="1956-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <date notAfter="1956-06-26"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="493">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1956-06-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159" cert="low">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="496">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <date evidence="conjecture" when="1956-07-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s6087993-24c1-4af1-bb68-79851ef7454e" key="497">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11924294X">Thea Sternheim</persName>
+                    <placeName ref="http://www.geonames.org/2988507">Paris</placeName>
+                    <date when="1956-07-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>
