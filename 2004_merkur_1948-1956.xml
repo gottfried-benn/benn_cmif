@@ -99,7 +99,7 @@
                     <date when="1948-10-03"/>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName>Merkur</orgName>
+                    <orgName ref="https://d-nb.info/gnd/4473971-0">Merkur</orgName>
                     <persName ref="https://d-nb.info/gnd/116015225">Hans Paeschke</persName>
                     <persName ref="https://d-nb.info/gnd/117136182">Joachim Moras</persName>
                     <placeName ref="http://www.geonames.org/2953504">Baden-Baden</placeName>
@@ -107,7 +107,7 @@
             </correspDesc>
             <correspDesc source="#m20c3ffc-6d38-429e-8cdb-7912df37f8a9" key="8 - Merkur an Benn">
                 <correspAction type="sent">
-                    <orgName>Merkur</orgName>
+                    <orgName ref="https://d-nb.info/gnd/4473971-0">Merkur</orgName>
                     <persName ref="https://d-nb.info/gnd/116015225">Hans Paeschke</persName>
                     <persName ref="https://d-nb.info/gnd/117136182">Joachim Moras</persName>
                     <placeName ref="http://www.geonames.org/2953504">Baden-Baden</placeName>
@@ -224,7 +224,7 @@
             </correspDesc>
             <correspDesc source="#m20c3ffc-6d38-429e-8cdb-7912df37f8a9" key="18 - Merkur an Benn">
                 <correspAction type="sent">
-                    <orgName>Merkur</orgName>
+                    <orgName ref="https://d-nb.info/gnd/4473971-0">Merkur</orgName>
                     <persName ref="https://d-nb.info/gnd/116015225">Hans Paeschke</persName>
                     <persName ref="https://d-nb.info/gnd/117136182">Joachim Moras</persName>
                     <placeName evidence="conjecture" ref="http://www.geonames.org/2953504">Baden-Baden</placeName>
@@ -322,7 +322,7 @@
                     <date when="1949-10-09"/>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName>Merkur</orgName>
+                    <orgName ref="https://d-nb.info/gnd/4473971-0">Merkur</orgName>
                     <persName ref="https://d-nb.info/gnd/116015225">Hans Paeschke</persName>
                     <persName ref="https://d-nb.info/gnd/117136182">Joachim Moras</persName>
                     <placeName evidence="conjecture" ref="http://www.geonames.org/2953504">Baden-Baden</placeName>
@@ -1156,7 +1156,7 @@
                     <date when="1954-02-05"/>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName>Merkur</orgName>
+                    <orgName ref="https://d-nb.info/gnd/4473971-0">Merkur</orgName>
                     <persName ref="https://d-nb.info/gnd/116015225">Hans Paeschke</persName>
                     <persName ref="https://d-nb.info/gnd/117136182">Joachim Moras</persName>
                     <placeName ref="http://www.geonames.org/2867714">München</placeName>
@@ -1180,7 +1180,7 @@
                     <date when="1954-02-24"/>
                 </correspAction>
                 <correspAction type="received">
-                    <orgName>Merkur</orgName>
+                    <orgName ref="https://d-nb.info/gnd/4473971-0">Merkur</orgName>
                     <persName ref="https://d-nb.info/gnd/116015225">Hans Paeschke</persName>
                     <persName ref="https://d-nb.info/gnd/117136182">Joachim Moras</persName>
                     <placeName ref="http://www.geonames.org/2867714">München</placeName>
