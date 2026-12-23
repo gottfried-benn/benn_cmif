@@ -10,10 +10,11 @@
                 <publisher>
                     <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
                 </publisher>
+                <idno type="url">https://raw.githubusercontent.com/gottfried-benn/benn_cmif/refs/heads/main/1966_gescher_1943-1953.xml</idno>
+                <date when="2026-12-22T09:08:03.738-01:00"/>
                 <availability>
                     <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
                 </availability>
-                <date when="2026-12-22T09:08:03.738-01:00"/>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="print" xml:id="kfcf21f4-81de-45c7-b616-99980b1d3b9a">Leonharda Gescher: Briefe von Gottfried Benn und Julius Gescher, in: Gottfried Benn: Den Traum alleine tragen. Neue Texte, Briefe, Dokumente, hg. v. Paul Raabe und Max Niedermayer, Wiesbaden 1966, S. 202–213.</bibl>

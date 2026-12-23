@@ -1,0 +1,433 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Gottfried Benn/Max Rychner: Briefwechsel 1930–1956</title>
+                <editor>Lena Kieninger<email>samuel.mueller@uni-wuerzburg.de</email>
+                </editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
+                </publisher>
+                <idno type="url">https://raw.githubusercontent.com/gottfried-benn/benn_cmif/refs/heads/main/1986_rychner_1930-1956.xml</idno>
+                <date when="2026-12-21T22:35:29.627-01:00"/>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="print" xml:id="w7d2e53b-3712-4cad-9007-2799a905335c">Gottfried Benn, Max Rychner: Briefwechsel 1930–1956, hg. v. Gerhard Schuster, Stuttgart 1986.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="1">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <date evidence="conjecture" when="1930"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notAfter="1930-09-06"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="2">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1930-09-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="3">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1930-11-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="4">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <date when="1931-09-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="5">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-10-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="6">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1931-11-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="7">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-05-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="8">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1932-11-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="9">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1932-12-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="10">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <date when="1949-05-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="11">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-05-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="12">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <date when="1949-06-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1949-06-16"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="13">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1949-06-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <date notAfter="1949-07-04"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="14">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1949-07-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="15">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-04-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="16">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1950-09-22"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="17">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1950-11-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <date notAfter="1950-12-12"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="18">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1950-12-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="19">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <persName ref="https://d-nb.info/gnd/118734806">Max Niedermayer</persName>
+                    <persName ref="https://d-nb.info/gnd/11920102X">Ernst Schulin</persName>
+                    <placeName ref="http://www.geonames.org/2873759">Marburg</placeName>
+                    <date when="1951-08-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="20">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1951-12-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <date notAfter="1952-01-01"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="21">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1952-01-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="22">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1952-10-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="23">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <date when="1952-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="24">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1952-12-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <date notAfter="1952-12-28"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="25">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1952-12-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="26">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1953-03-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date notAfter="1953-03-31"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="27">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1953-03-31"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="28">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116712503">Elly Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1953-04-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="29">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1954-10-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="30">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-10-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="31">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116712503">Elly Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1955-05-31"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date notAfter="1955-06-02"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="32">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1955-06-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116712503">Elly Rychner</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2657896">Zürich</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="33">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1955-06-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="34">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1955-06-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="35">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date notBefore="1955-06-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116712503">Elly Rychner</persName>
+                    <date notAfter="1955-06-13"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="36">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116712503">Elly Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1955-06-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="37">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1955-06-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="38">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1955-06-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <persName ref="https://d-nb.info/gnd/116712503">Elly Rychner</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date notAfter="1955-07-02"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#w7d2e53b-3712-4cad-9007-2799a905335c" key="39">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118750526">Max Rychner</persName>
+                    <placeName ref="http://www.geonames.org/2657896">Zürich</placeName>
+                    <date when="1955-07-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>

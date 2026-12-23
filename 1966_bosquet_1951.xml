@@ -10,10 +10,11 @@
                 <publisher>
                     <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
                 </publisher>
+                <idno type="url">https://raw.githubusercontent.com/gottfried-benn/benn_cmif/refs/heads/main/1966_bosquet_1951.xml</idno>
+                <date when="2026-12-18T20:16:40.815-01:00"/>
                 <availability>
                     <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
                 </availability>
-                <date when="2026-12-18T20:16:40.815-01:00"/>
             </publicationStmt>
             <sourceDesc>
                 <bibl type="print" xml:id="n99831e2-5fe0-4f1d-80e2-43a45242a5ec">Gottfried Benn: Briefe an Alain Bosquet, in: Gottfried Benn: Den Traum alleine tragen. Neue Texte, Briefe, Dokumente, hg. v. Paul Raabe und Max Niedermayer, Wiesbaden 1966, S. 218–220.</bibl>
