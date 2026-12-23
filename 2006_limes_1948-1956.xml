@@ -1802,7 +1802,7 @@
                 <correspAction type="received">
                     <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
                     <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
-                    <date when="1949-01-06"/>
+                    <date when="1950-01-06"/>
                 </correspAction>
             </correspDesc>
             <correspDesc source="#mdf6e3fa-f4a1-4e81-9c17-23eff1c4bb88" key="155">
@@ -1895,7 +1895,7 @@
                 <correspAction type="received">
                     <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
                     <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
-                    <date when="1949-01-18"/>
+                    <date when="1950-01-18"/>
                 </correspAction>
             </correspDesc>
             <correspDesc source="#mdf6e3fa-f4a1-4e81-9c17-23eff1c4bb88" key="163">
@@ -8152,7 +8152,7 @@
                 <correspAction type="received">
                     <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
                     <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
-                    <date when="1954-01-06"/>
+                    <date when="1955-01-06"/>
                 </correspAction>
             </correspDesc>
             <correspDesc source="#mdf6e3fa-f4a1-4e81-9c17-23eff1c4bb88" key="717">
@@ -9356,7 +9356,7 @@
                 <correspAction type="received">
                     <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
                     <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
-                    <date when="1955-01-28"/>
+                    <date when="1956-01-28"/>
                 </correspAction>
             </correspDesc>
             <correspDesc source="#mdf6e3fa-f4a1-4e81-9c17-23eff1c4bb88" key="823">
