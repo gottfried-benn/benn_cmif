@@ -1,0 +1,120 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Briefe von Gottfried Benn und Julius Gescher</title>
+                <editor>Lena Kieninger<email>lena.kieninger@stud-mail.uni-wuerzburg.de</email>
+                </editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
+                </publisher>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
+                </availability>
+                <date when="2026-12-22T09:08:03.738-01:00"/>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="print" xml:id="kfcf21f4-81de-45c7-b616-99980b1d3b9a">Leonharda Gescher: Briefe von Gottfried Benn und Julius Gescher, in: Gottfried Benn: Den Traum alleine tragen. Neue Texte, Briefe, Dokumente, hg. v. Paul Raabe und Max Niedermayer, Wiesbaden 1966, S. 202–213.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <correspDesc source="#kfcf21f4-81de-45c7-b616-99980b1d3b9a" key="1">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <persName ref="https://d-nb.info/gnd/1268489220">Herta Benn</persName>
+                    <placeName ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                    <date when="1943-09-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116595361">Julius Gescher</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#kfcf21f4-81de-45c7-b616-99980b1d3b9a" key="2">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                    <date when="1943-12-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116595361">Julius Gescher</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#kfcf21f4-81de-45c7-b616-99980b1d3b9a" key="3">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                    <date when="1944-01-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116595361">Julius Gescher</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#kfcf21f4-81de-45c7-b616-99980b1d3b9a" key="4">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                    <date when="1944-02-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116595361">Julius Gescher</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#kfcf21f4-81de-45c7-b616-99980b1d3b9a" key="5">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                    <date when="1944-04-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116595361">Julius Gescher</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#kfcf21f4-81de-45c7-b616-99980b1d3b9a" key="6">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116595361">Julius Gescher</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1944-06-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/3098722">Landsberg an der Warthe</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#kfcf21f4-81de-45c7-b616-99980b1d3b9a" key="7">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1946-01-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118688049">Jürgen Eggebrecht</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#kfcf21f4-81de-45c7-b616-99980b1d3b9a" key="8">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/107113597">Leonharda Gescher</persName>
+                    <date when="1949-07-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#kfcf21f4-81de-45c7-b616-99980b1d3b9a" key="9">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1953-02-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/107113597">Leonharda Gescher</persName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>

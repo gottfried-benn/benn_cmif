@@ -1,0 +1,506 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Gottfried Benn - Briefe an Karl Pagel</title>
+                <editor>Lena Kieninger<email>lena.kieninger@stud-mail.uni-wuerzburg.de</email>
+                </editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
+                </publisher>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
+                </availability>
+                <date when="2026-12-18T20:28:25.18-01:00"/>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="print" xml:id="s8d7c81e-b780-4409-96db-11ff64b4162a">Gottfried Benn: Briefe an den Halb-Chef. Mitgeteilt von Karl Pagel, in: Neue Deutsche Hefte 19 (1972), Heft 1, S. 26–61.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="1">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1934-01-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="2">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1934-03-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="3">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1934-05-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="4">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2623188">Charlottenlund</placeName>
+                    <date when="1934-12-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="5">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1935-01-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                    <date evidence="conjecture" when="1935-01-02"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="6">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1935-01-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="7">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1935-01-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="8">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1935-04-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="8a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1935-04-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date notAfter="1935-04-07"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="9">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1935-04-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                    <date notAfter="1935-04-08"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="9a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1935-04-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date notAfter="1935-04-09"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="10">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1935-04-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="11">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1935-12-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="11a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1935-12-23"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="13">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-04-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                    <date notAfter="1936-04-18"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="13a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1936-04-18"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="14">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-05-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1936-05-07"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="14a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1936-05-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="15">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-05-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date evidence="conjecture" when="1936-05-26"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="15a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1936-05-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="16">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-05-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="16a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1936-06-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="17">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-06-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="17a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1936-06-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="18">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-06-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                    <date notAfter="1936-06-19"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="18a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1936-06-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date evidence="conjecture" when="1936-06-20"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="19">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName evidence="conjecture" ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-06-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                    <date notAfter="1936-06-25"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="19a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1936-06-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="20">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2874111">Malente</placeName>
+                    <date when="1936-08-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="20a">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/104216522">Karl Heinz Hederich</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1936-08-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <orgName>Deutsche Verlags-Anstalt</orgName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="21">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2874111">Malente</placeName>
+                    <date when="1936-08-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="22">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2910831">Hannover</placeName>
+                    <date when="1936-08-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="23">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1936-08-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="24">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1937-12-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="25">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1937-12-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="25a">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118712853">Hanns Johst</persName>
+                    <date when="1937-09-21"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/143615289">Anton Waldmann</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="25b">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11855123X">Heinrich Himmler</persName>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/117395269">Wolfgang Willrich</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="25c">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1937-12-13"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="26">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1938-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="27">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1938-01-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Erika Pagel</persName>
+                    <date notAfter="1938-01-29"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="27a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1938-01-29"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="28">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1942-07-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="29">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-05-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="29a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1951-06-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="30">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-06-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="30a">
+                <correspAction type="sent">
+                    <persName>Karl Pagel</persName>
+                    <date when="1956-05-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#s8d7c81e-b780-4409-96db-11ff64b4162a" key="31">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1956-05-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>Karl Pagel</persName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>

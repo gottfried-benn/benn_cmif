@@ -1,0 +1,157 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Gottfried Benn/Richard Alewyn: Briefwechsel 1951–1956</title>
+                <editor>Lena Kieninger<email>lena.kieninger@stud-mail.uni-wuerzburg.de</email>
+                </editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>
+                    <ref target="https://www.germanistik.uni-wuerzburg.de/prof-ndl/team/kraft/">Stephan Kraft</ref>
+                </publisher>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
+                </availability>
+                <date when="2026-12-22T09:17:16.584-01:00"/>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="print" xml:id="a3121dc8-ad80-42c2-b14d-a6aa2b6591ac">Briefwechsel Gottfried Benn – Richard Alewyn 1951–1956, hg. v. Editionspraktischen Seminar, in: Berliner Hefte zur Geschichte des literarischen Lebens 5 (2003), S. 25–50.</bibl>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="1">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                    <placeName ref="http://www.geonames.org/2886242">Köln</placeName>
+                    <date when="1951-08-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-08-04"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="2">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1951-09-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                    <date evidence="conjecture" when="1951-10-01"/>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="3">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                    <placeName ref="http://www.geonames.org/2886242">Köln</placeName>
+                    <date when="1951-10-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="4">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                    <placeName ref="http://www.geonames.org/2886242">Köln</placeName>
+                    <date when="1951-10-19"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="5">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1954-07-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="6">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                    <placeName ref="http://www.geonames.org/2886242">Köln</placeName>
+                    <date when="1954-08-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="7">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1956-05-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="8">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/118509047">Gottfried Benn</persName>
+                    <date when="1956-06-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="9">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <date when="1956-07-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="10">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1956-07-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="11">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1956-10-08"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                </correspAction>
+            </correspDesc>
+            <correspDesc source="#a3121dc8-ad80-42c2-b14d-a6aa2b6591ac" key="12">
+                <correspAction type="sent">
+                    <persName ref="https://d-nb.info/gnd/11850181X">Richard Alewyn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                    <date when="1956-10-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="https://d-nb.info/gnd/116121041">Ilse Benn</persName>
+                    <placeName ref="http://www.geonames.org/2950159">Berlin</placeName>
+                </correspAction>
+            </correspDesc>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>
